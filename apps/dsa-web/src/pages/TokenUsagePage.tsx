@@ -2,7 +2,7 @@ import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import { Activity, Clock3, Cpu, Database, Gauge, RefreshCw } from 'lucide-react';
 import { usageApi, type UsageDashboard, type UsageModelBreakdown, type UsagePeriod } from '../api/usage';
 import type { ParsedApiError } from '../api/error';
-import { ApiErrorAlert, AppPage, Card, EmptyState, PageHeader, StatCard } from '../components/common';
+import { ApiErrorAlert, Card, EmptyState, PageHeader, StatCard } from '../components/common';
 import { useUiLanguage } from '../contexts/UiLanguageContext';
 import type { UiLanguage, UiTextKey, UiTextParams } from '../i18n/uiText';
 import { cn } from '../utils/cn';
@@ -142,7 +142,7 @@ const TokenUsagePage: React.FC = () => {
   }, [dashboard]);
 
   return (
-    <AppPage>
+    <div className="flex h-[calc(100vh-5rem)] w-full flex-col overflow-hidden sm:h-[calc(100vh-5.5rem)] lg:h-[calc(100vh-2rem)] px-4 pb-8 pt-4 md:px-6 lg:px-8">
       <div className="space-y-5">
         <PageHeader
           eyebrow={t('usage.eyebrow')}
@@ -292,7 +292,7 @@ const TokenUsagePage: React.FC = () => {
           </>
         ) : null}
       </div>
-    </AppPage>
+    </div>
   );
 };
 

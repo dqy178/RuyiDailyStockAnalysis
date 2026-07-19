@@ -125,7 +125,7 @@
   --nav-hover-bg: hsl(var(--primary) / 0.05);
   --nav-icon-active: hsl(var(--primary));
   --nav-item-height: 2.75rem;
-  --nav-item-padding-x: 1rem;
+  --nav-item-padding-x: 30px;
   --nav-indicator-width: 0.25rem;
   --nav-indicator-bg: hsl(var(--primary));
   --nav-indicator-shadow: hsl(var(--primary) / 0.52);
@@ -403,7 +403,7 @@
   --nav-hover-bg: hsl(var(--primary) / 0.06);
   --nav-icon-active: hsl(var(--primary));
   --nav-item-height: 2.75rem;
-  --nav-item-padding-x: 1rem;
+  --nav-item-padding-x: 30px;
   --nav-indicator-width: 0.25rem;
   --nav-indicator-bg: hsl(var(--primary));
   --nav-indicator-shadow: hsl(var(--primary) / 0.8);

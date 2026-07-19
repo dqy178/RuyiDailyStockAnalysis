@@ -12,7 +12,7 @@ import {
   type AlertTypeFilter,
 } from '../components/alerts/AlertRuleList';
 import { AlertTriggerHistory } from '../components/alerts/AlertTriggerHistory';
-import { ApiErrorAlert, AppPage, Card, EmptyState, InlineAlert, Loading, PageHeader } from '../components/common';
+import { ApiErrorAlert, Card, EmptyState, InlineAlert, Loading, PageHeader } from '../components/common';
 import type {
   AlertNotificationItem,
   AlertRuleCreateRequest,
@@ -99,7 +99,7 @@ function formatNotificationStatus(notification: AlertNotificationItem): string {
 
 const AlertsPage: React.FC = () => {
   useEffect(() => {
-    document.title = '告警中心 - DSA';
+    document.title = '告警中心 - 如意金股';
   }, []);
 
   const [rules, setRules] = useState<AlertRuleItem[]>([]);
@@ -259,7 +259,7 @@ const AlertsPage: React.FC = () => {
   };
 
   return (
-    <AppPage className="space-y-5">
+    <div className="flex h-[calc(100vh-5rem)] w-full flex-col overflow-hidden sm:h-[calc(100vh-5.5rem)] lg:h-[calc(100vh-2rem)] px-4 pb-8 pt-4 md:px-6 lg:px-8 space-y-5">
       <PageHeader
         eyebrow="Alert Center"
         title="告警中心"
@@ -359,7 +359,7 @@ const AlertsPage: React.FC = () => {
           </div>
         ) : null}
       </Card>
-    </AppPage>
+    </div>
   );
 };
 

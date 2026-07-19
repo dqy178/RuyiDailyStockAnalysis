@@ -6,7 +6,6 @@ import { getParsedApiError, type ParsedApiError } from '../api/error';
 import { historyApi } from '../api/history';
 import {
   ApiErrorAlert,
-  AppPage,
   Card,
   ConfirmDialog,
   Drawer,
@@ -970,7 +969,7 @@ const DecisionSignalsPage: React.FC = () => {
   const totalPages = Math.max(1, Math.ceil(total / PAGE_SIZE));
 
   return (
-    <AppPage>
+    <div className="flex h-[calc(100vh-5rem)] w-full flex-col overflow-hidden sm:h-[calc(100vh-5.5rem)] lg:h-[calc(100vh-2rem)] px-4 pb-8 pt-4 md:px-6 lg:px-8">
       <div className="space-y-5">
         <PageHeader
           eyebrow={t('decisionSignals.activeOnly')}
@@ -1400,7 +1399,7 @@ const DecisionSignalsPage: React.FC = () => {
         onConfirm={() => void handleStatusUpdate()}
         onCancel={() => setPendingStatus(null)}
       />
-    </AppPage>
+    </div>
   );
 };
 
